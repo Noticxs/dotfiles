@@ -1,0 +1,10 @@
+[general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
+
+[window]
+decorations = "none"
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font Propo" }
+size = 12.0
+

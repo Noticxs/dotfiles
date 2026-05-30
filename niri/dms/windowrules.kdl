@@ -1,0 +1,170 @@
+window-rule {
+    opacity 0.8
+}
+// window-rule {
+//     match app-id=r#"^firefox$"#
+//     opacity 0.99999
+// }
+window-rule {
+    match app-id=r#"^com.mitchellh.ghostty$"#
+    match app-id=r#"^blender$"#
+    opacity 0.8
+
+    background-effect {
+        blur false
+        xray false
+    }
+}
+window-rule {
+    match app-id=r#"^org\.wezfurlong\.wezterm$"#
+    default-column-width {}
+}
+window-rule {
+    match app-id=r#"^org\.gnome\."#
+    draw-border-with-background false
+    geometry-corner-radius 12
+    clip-to-geometry true
+}
+window-rule {
+    match app-id=r#"^gnome-control-center$"#
+    match app-id=r#"^pavucontrol$"#
+    match app-id=r#"^nm-connection-editor$"#
+    default-column-width { proportion 0.5; }
+    open-floating false
+}
+window-rule {
+    match app-id=r#"^seanime-denshi$"#
+    match app-id=r#"^steam_desktop$"#
+    match app-id=r#"^steam_proton$"#
+    match app-id=r#"^libresprite$"#
+    open-fullscreen true
+    opacity 0.99999
+
+    background-effect {
+        blur false
+        xray false
+    }
+}
+window-rule {
+    match app-id=r#"^readest$"#
+
+    open-maximized true
+    background-effect {
+        blur false
+        xray false
+    }
+}
+window-rule {
+    match app-id=r#"^org.gnome.Calculator$"#
+    match app-id=r#"^blueman-manager$"#
+    match app-id=r#"^org\.gnome\.Nautilus$"#
+    match app-id=r#"^xdg-desktop-portal$"#
+    match app-id=r#"^Alacritty$"#
+    match app-id=r#"^com.mitchellh.ghostty$"#
+    open-floating true
+
+    opacity 0.8
+
+    background-effect {
+        blur true
+        xray false
+    }
+}
+window-rule {
+    // match app-id=r#"^firefox$"#
+    match app-id=r#"^steam$"#
+    match app-id=r#"^obsidian$"#
+    match app-id=r#"^vesktop$"#
+    match app-id=r#"^com.usebottles.bottles$"#
+    match app-id=r#"^org\.kde\.kdeconnect\.app$"#
+    match app-id=r#"^modrinth-app-wrapped$"#
+    match app-id=r#"^im.riot.Riot$"#
+    match app-id=r#"^org\.kde\.krita$"#
+
+    open-maximized true
+    background-effect {
+        blur false
+        xray false
+    }
+}
+window-rule {
+    match app-id=r#"^mpv$"#
+
+    // open-fullscreen true
+    open-floating true
+
+    opacity 0.99999
+    background-effect {
+        xray false
+        blur false
+    }
+
+}
+window-rule {
+    match app-id=r#"^steam$"# title=r#"^notificationtoasts_\d+_desktop$"#
+    default-floating-position x=10 y=10 relative-to="bottom-right"
+    open-focused false
+}
+window-rule {
+    match app-id=r#"^org\.wezfurlong\.wezterm$"#
+    match app-id="Alacritty"
+    match app-id="zen"
+    match app-id="kitty"
+    draw-border-with-background false
+}
+window-rule {
+    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
+    match app-id=r#"librewolf$"# title="^Picture-in-Picture$"
+    match app-id="zoom"
+    open-floating true
+
+    // 536 x 302
+    min-width 536
+    max-width 536
+    min-height 302
+    max-height 302
+
+    // 1376, 726
+    default-floating-position x=1376 y=726 relative-to="top-left"
+
+    opacity 0.9999
+}
+window-rule {
+    match app-id="localsend"
+    open-floating true
+    opacity 0.99999
+
+
+    min-width 1070
+    max-width 1070
+    min-height 611
+    max-height 611
+}
+window-rule {
+    match app-id=r#"^librewolf$"#
+    match app-id=r#"^dev.zed.Zed$"#
+    match app-id=r#"^com.obsproject.Studio$"#
+    match app-id=r#"^org.gajim.Gajim$"#
+    match app-id=r#"^mokai$"#
+
+    open-maximized true
+
+    background-effect {
+        blur true
+        xray false
+    }
+}
+window-rule {
+    match app-id=r#"^io.bassi.Amberol$"#
+
+    open-floating true
+
+    min-width 1313
+    max-width 1313
+    min-height 750
+    max-height 750
+}
+window-rule {
+    match app-id=r#"^com.gabm.satty$"#
+    opacity 0.99999
+}
