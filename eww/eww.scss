@@ -1,5 +1,5 @@
 /* DMS Matugen */
-@import "~/.config/gtk-3.0/dank-colors.css";
+@import "/home/noticxs/.config/gtk-3.0/dank-colors.css";
 
 * {
     all: unset;
@@ -24,4 +24,21 @@
     font-size: 64px;
     color: #{"@window_fg_color"};
     /* font-family: monospace; */
+}
+
+.activate_container {
+    /* background-color: #{"alpha(@window_bg_color, 0.4)"};
+    border: 1px solid #{"@accent_bg_color"};
+    border-radius: 12px;
+    padding: 15px; */
+}
+
+.title_activate {
+    font-size: 24px;
+    color: #{"@window_fg_color"};
+}
+
+.subtitle_activate {
+    font-size: 14px;
+    color: #{"@window_fg_color"};
 }

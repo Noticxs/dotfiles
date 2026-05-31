@@ -15,7 +15,7 @@
 (defpoll current_time :interval "1s"
   "date '+%H:%M'")
 
-(defwindow my_window
+(defwindow desktop_clock
   :monitor 0
   :geometry (geometry :x "20px"
                       :y "20px"
@@ -28,3 +28,24 @@
   :wm-ignore true
   :focusable false
   (datewidget))
+
+(defwidget activate_artix_text []
+  (box :class "activate_container"
+       :orientation "v"
+       :space-evenly false
+       (label :class "title_activate" :text "Active Artix Linux")
+       (label :class "subtitle_activate" :text "pls go to https://activate.ametrine.cc/ to activate")))
+
+(defwindow activate_artix
+  :monitor 0
+  :geometry (geometry :x "20px"
+                      :y "0px"
+                      :width "250px"
+                      :height "100px"
+                      :anchor "bottom right")
+
+  :stacking "fg"
+  :windowtype "desktop"
+  :wm-ignore true
+  :focusable false
+  (activate_artix_text))
