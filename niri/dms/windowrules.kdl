@@ -146,6 +146,7 @@ window-rule {
     match app-id=r#"^com.obsproject.Studio$"#
     match app-id=r#"^org.gajim.Gajim$"#
     match app-id=r#"^mokai$"#
+    match app-id=r#"^spotify$"#
 
     open-maximized true
 
