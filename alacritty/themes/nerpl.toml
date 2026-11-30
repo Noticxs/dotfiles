@@ -1,0 +1,29 @@
+# nerpl - noticxs
+
+[colors.primary]
+background = "#141415"
+foreground = "#e8e8d3"
+
+[colors.cursor]
+text   = "#141415"
+cursor = "#e8e8d3"
+
+[colors.normal]
+black   = "#282828"
+red     = "#d75f5f"
+green   = "#87af5f"
+yellow  = "#f0c674"
+blue    = "#81a2be"
+magenta = "#b294bb"
+cyan    = "#8abeb7"
+white   = "#e8e8d3"
+
+[colors.bright]
+black   = "#555555"
+red     = "#e88383"
+green   = "#a0d170"
+yellow  = "#ffea85"
+blue    = "#9bbddc"
+magenta = "#d1b3da"
+cyan    = "#a6ded6"
+white   = "#ffffff"
