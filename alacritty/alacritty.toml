@@ -1,10 +1,17 @@
 [general]
-import = [
-  "~/.config/alacritty/dank-theme.toml"
-]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
 
 [font]
-normal = { family = "JetBrainsMono Nerd Font Propo" }
+# normal = { family = "FiraCode", style = "Regular" }
+# bold = { family = "FiraCode", style = "Bold" }
+# italic = { family = "FiraCode", style = "Italic" }
+
+normal = { family = "JetBrainsMonoNL Nerd Font Propo", style = "Regular" }
+italic = { family = "JetBrainsMonoNL Nerd Font Propo", style = "Italic" }
+bold = { family = "JetBrainsMonoNL Nerd Font Propo", style = "Bold" }
+
+builtin_box_drawing = true
+
 size = 12.0
 
 [window]

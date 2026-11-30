@@ -210,7 +210,7 @@ EndeavourOS = "ndev "
 Fedora = "fed "
 FreeBSD = "fbsd "
 Garuda = "garu "
-Gentoo = "gent "
+Gentoo = "Gentoo "
 HardenedBSD = "hbsd "
 Illumos = "lum "
 Ios = "ios "
@@ -245,7 +245,6 @@ Ultramarine = "ultm "
 Unknown = "unk "
 Uos = "uos "
 Void = "void "
-Windows = "win "
 Zorin = "zorn "
 
 [package]
@@ -330,3 +329,4 @@ symbol = "xmake "
 
 [zig]
 symbol = "zig "
+

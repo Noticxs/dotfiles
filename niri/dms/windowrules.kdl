@@ -1,10 +1,11 @@
 window-rule {
     opacity 0.8
 }
-// window-rule {
-//     match app-id=r#"^firefox$"#
-//     opacity 0.99999
-// }
+window-rule {
+    match app-id=r#"^firefox$"#
+    match app-id=r#"^gloop$"#
+    opacity 0.99999
+}
 window-rule {
     match app-id=r#"^com.mitchellh.ghostty$"#
     match app-id=r#"^blender$"#
@@ -55,12 +56,14 @@ window-rule {
     }
 }
 window-rule {
-    match app-id=r#"^org.gnome.Calculator$"#
+    match app-id=r#"^gnome-calculator$"#
     match app-id=r#"^blueman-manager$"#
     match app-id=r#"^org\.gnome\.Nautilus$"#
     match app-id=r#"^xdg-desktop-portal$"#
     match app-id=r#"^Alacritty$"#
     match app-id=r#"^com.mitchellh.ghostty$"#
+    match app-id=r#"^GTK Application$"#
+
     open-floating true
 
     opacity 0.8
@@ -151,7 +154,7 @@ window-rule {
     open-maximized true
 
     background-effect {
-        blur true
+        blur false
         xray false
     }
 }

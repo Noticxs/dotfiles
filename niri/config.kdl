@@ -85,17 +85,11 @@ environment {
 }
 
 spawn-at-startup "dbus-update-activation-environment --all"
-spawn-at-startup "xwayland-satellite" ":1"
-spawn-at-startup "niri-float-sticky"
-spawn-at-startup "dms" "run"
-spawn-at-startup "eww" "daemon"
-spawn-at-startup "eww" "open" "desktop_clock"
-spawn-at-startup "kdeconnectd"
-spawn-at-startup "kdeconnect-indicator"
-spawn-at-startup "localsend"
 spawn-at-startup "pipewire"
-spawn-at-startup "pipewire-pulse"
 spawn-at-startup "wireplumber"
+spawn-at-startup "pipewire-pulse"
+spawn-at-startup "xwayland-satellite" ":1"
+spawn-at-startup "noctalia"
 
 hotkey-overlay {
     skip-at-startup
@@ -170,3 +164,6 @@ include "dms/outputs.kdl"
 include "dms/cursor.kdl"
 
 include "dms/windowrules.kdl"
+
+
+include "noctalia.kdl"

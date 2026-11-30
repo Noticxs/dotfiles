@@ -52,7 +52,7 @@ binds {
     }
 
     Mod+W { spawn "alacritty"; }
-    Alt+Space { spawn-sh "dms ipc call spotlight toggle"; }
+    Alt+Space { spawn-sh "fuzzel"; }
     Super+Shift+L { spawn "wlogout"; }
 
     // === Window Management ===
